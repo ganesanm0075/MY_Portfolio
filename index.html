@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>GANESAN M Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--primary:#2563eb;--primary2:#1d4ed8;--bg:#f8fafc;--white:#fff;
+--text:#1f2937;--muted:#6b7280;--border:#e5e7eb;}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:var(--bg);color:var(--text)}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:99}
+nav{max-width:1100px;margin:auto;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+nav ul{display:flex;list-style:none;gap:24px}
+nav a{text-decoration:none;color:var(--text)}
+.logo{font-size:24px;font-weight:700;color:var(--primary)}
+section{max-width:1100px;margin:auto;padding:80px 20px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;min-height:85vh}
+.hero img{width:320px;height:320px;border-radius:50%;object-fit:cover;border:6px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.hero h1{font-size:52px;margin-bottom:10px}
+.hero p{color:var(--muted);line-height:1.8;margin:18px 0}
+.btn{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;margin-right:10px}
+.btn:hover{background:var(--primary2)}
+h2{font-size:34px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:22px;box-shadow:0 4px 12px rgba(0,0,0,.04)}
+.card h3{margin-bottom:10px}
+.skill{margin:12px 0}
+.bar{height:8px;background:#e5e7eb;border-radius:99px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--primary)}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--border)}
+.reveal{opacity:0;transform:translateY(25px);transition:.6s}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.hero img{margin:auto}nav{flex-direction:column;gap:10px}}
+</style>
+</head>
+<body>
+<header><nav><div class="logo">GANESAN M</div><ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
+<section class="hero reveal">
+<div><h1>Hello, I'm GANESAN M</h1><h3>GRAPHIC DESIGNER | WEB DEVELOPER | MERN STACK | ROBLOX DEVELOPER</h3><p> I create visually stunning and functionally robust digital experiences.</p><a class="btn" href="#">Download CV</a><a class="btn" href="#contact">Contact</a></div>
+<div style="text-align:center"><img src="images/profile.jpg" alt="Profile"></div>
+</section>
+<section id="about" class="reveal"><h2>About Me</h2><div class="card"><p>
+
+Hello! I'm a passionate Graphic Designer and an aspiring MERN Stack Developer who enjoys creating clean, user-friendly, and visually appealing digital experiences. I have a strong interest in both website development and game development, and I enjoy learning new technologies that help me build creative and practical solutions.
+
+I am currently improving my problem-solving skills by practicing on LeetCode and continuously expanding my knowledge of full-stack web development. I enjoy working on real-world projects that help me grow both technically and creatively.
+
+One of my strengths is communication and teamwork. I work well in group environments, enjoy sharing ideas, and believe that collaboration leads to better results. I am always eager to learn, adapt to new challenges, and contribute positively to every project I work on.
+</p></div></section>
+<section id="skills" class="reveal"><h2>Skills</h2>
+<div class="skill">HTML<div class="bar"><span style="width:95%"></span></div></div>
+<div class="skill">CSS<div class="bar"><span style="width:90%"></span></div></div>
+<div class="skill">JavaScript<div class="bar"><span style="width:85%"></span></div></div>
+<div class="skill">MERN STACK<div class="bar"><span style="width:45%"></span></div></div>
+<div class="skill">PYTHON<div class="bar"><span style="width:45%"></span></div></div>
+<div class="skill">c,c++,c#<div class="bar"><span style="width:45%"></span></div></div>
+<div class="skill">Java<div class="bar"><span style="width:45%"></span></div></div>
+<div class="skill">LUA<div class="bar"><span style="width:45%"></span></div></div>
+
+</section>
+<section id="projects" class="reveal"><h2>Projects</h2><div class="grid">
+<div class="card"><h3>Project One</h3><p>Description.</p></div>
+<div class="card"><h3>Project Two</h3><p>Description.</p></div>
+<div class="card"><h3>Project Three</h3><p>Description.</p></div>
+</div></section>
+<section class="reveal"><h2>Education</h2><div class="card"><h3>B E COMPUTER SCIENCE AND ENGINEERING</h3><p>GOVERNMENT COLLEGE OF ENGINEERING, DHARMAPURI • 2024 - 2028</p></div></section>
+<section id="contact" class="reveal"><h2>Contact</h2><div class="card"><p>Email: m.ganesan0075@gmail.com</p><p>Phone: +91 8056726122</p><p>GitHub: https://github.com/ganesanm0075</p><p>LinkedIn: https://www.linkedin.com/in/ganesan-m-0133723a6/</p></div></section>
+<footer>© 2026 GANESAN M. All Rights Reserved.</footer>
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}));
+document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
+</script>
+</body></html>
